@@ -86,7 +86,10 @@ Curious by Nature , Coder by Choice , Engineer by Vision
 
 ---
 
-*"Code is like humor. When you have to explain it, it's bad."* – Cory House
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" width="100%">
+</div>
 
 <div align="center">
   <sub>Built with ❤️ and lots of ☕</sub>
