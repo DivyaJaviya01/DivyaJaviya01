@@ -44,9 +44,9 @@ Curious by Nature , Coder by Choice , Engineer by Vision
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://divyajaviya01.github.io" alt="GitHub Stats"/>
-  <img src="https://divyajaviya01.github.io" alt="GitHub Streak"/>
-  <img src="https://divyajaviya01.github.io" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=DivyaJaviya01&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DivyaJaviya01&theme=dark&hide_border=false" alt="GitHub Streak"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DivyaJaviya01&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
 </div>
 
 ---
@@ -56,9 +56,9 @@ Curious by Nature , Coder by Choice , Engineer by Vision
 <div align="center">
   
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divya.javiya01@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://divyajaviya01.github.io )
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://divyajaviya01.github.io)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=todoist&logoColor=white)](https://divyajaviya01.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divya-javiya-b22b6b3a6 )
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DivyaJaviya01)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=todoist&logoColor=white)](https://divya-javiya.page.gd)
 
 </div>
 
@@ -67,7 +67,7 @@ Curious by Nature , Coder by Choice , Engineer by Vision
 ### 📝 Daily Inspiration
 
 <div align="center">
-  <img src="https://divyajaviya01.github.io" alt="Random Dev Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
 </div>
 
 ---
@@ -88,7 +88,7 @@ Curious by Nature , Coder by Choice , Engineer by Vision
 
 
 <div align="center">
-  <img src="https://divyajaviya01.github.io" width="100%">
+  <img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" width="100%">
 </div>
 
 <div align="center">
