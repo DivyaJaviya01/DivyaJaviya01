@@ -77,6 +77,10 @@ Six things I've shipped — from AI SaaS to 3D browser games. **Every card opens
 <img src="assets/contributions.svg" width="100%" alt="Contribution grid for the last 12 months — refreshed automatically every day." />
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/DivyaJaviya01/DivyaJaviya01/output/snake.svg" width="100%" alt="Animated snake eating its way through my contribution graph" />
+</p>
+
+<p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=DivyaJaviya01&show_icons=true&bg_color=0e0e11&title_color=ff6a2b&text_color=c9c5bc&icon_color=ffc23d&border_color=24242b&border_radius=16&cache_seconds=86400" alt="Divya's GitHub stats: stars, commits, pull requests and issues" />
   &nbsp;
   <img height="170" src="https://streak-stats.demolab.com?user=DivyaJaviya01&border=24242b&background=0E0E11&stroke=24242b&ring=FF6A2B&fire=FFC23D&currStreakNum=EEEAE2&sideNums=EEEAE2&currStreakLabel=FF6A2B&sideLabels=FFC23D&dates=9b978f&border_radius=16" alt="GitHub contribution streak" />
