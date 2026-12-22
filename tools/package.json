@@ -2,6 +2,11 @@
   "name": "profile-readme-assets",
   "private": true,
   "type": "module",
-  "scripts": { "build": "node build-assets.mjs" },
-  "dependencies": { "opentype.js": "^2.0.2" }
+  "scripts": {
+    "build": "node build-assets.mjs",
+    "contributions": "node update-contributions.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^2.0.2"
+  }
 }
