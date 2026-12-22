@@ -1,0 +1,7 @@
+{
+  "name": "profile-readme-assets",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build-assets.mjs" },
+  "dependencies": { "opentype.js": "^2.0.2" }
+}
